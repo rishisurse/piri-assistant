@@ -1,0 +1,29 @@
+# Virtual envs & build outputs
+.venv/
+.venv312/
+__pycache__/
+build/
+dist/
+dist_v2/
+_internal/
+.chroma_db/
+*.spec
+
+# Large voice models (GitHub blocks files > 100 MB)
+*.onnx
+*.bin
+*.mp3
+*.log
+
+# SECRETS & PERSONAL DATA (NEVER UPLOAD!)
+config.py
+piri_config.json
+credentials.json
+token.json
+memory.txt
+chat_history.json
+piri_data.json
+docs_index.json
+docs/
+workspace/
+skills/registry.json
