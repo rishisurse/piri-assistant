@@ -276,3 +276,9 @@ The following sensitive files and directories are excluded from Git using `.giti
 ---
 
 *Piri is designed to be more than a chatbot. It aims to become a personal AI companion that can communicate, understand your screen, assist with coding, automate everyday PC tasks, and help manage your digital life.*
+
+
+<img width="1115" height="707" alt="image" src="https://github.com/user-attachments/assets/01524545-88a7-4527-96ab-f33b90674596" />
+
+<img width="1142" height="736" alt="image" src="https://github.com/user-attachments/assets/790e1dc6-54d4-47cd-a11c-793128afa050" />
+
