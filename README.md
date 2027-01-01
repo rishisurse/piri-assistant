@@ -246,8 +246,9 @@ The following sensitive files and directories are excluded from Git using `.giti
 
 - Sensitive PC actions require explicit user confirmation.
 - External Git-based skills require approval before execution.
-- Code and shell operations are restricted to the designated workspace.
+- Shell commands start in the workspace folder but can affect other files, so Piri asks before running them.
 - Local AI processing is available through Ollama.
+- In online mode, voice, chats and screenshots are sent to Google.
 
 ---
 
